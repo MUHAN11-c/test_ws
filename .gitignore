@@ -1,0 +1,7 @@
+/.vscode
+/build
+/log
+/install
+/marscode
+src/.vscode
+src/.mypy_cache
