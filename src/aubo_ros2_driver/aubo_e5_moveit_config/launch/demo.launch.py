@@ -3,5 +3,9 @@ from moveit_configs_utils.launches import generate_demo_launch
 
 
 def generate_launch_description():
-    moveit_config = MoveItConfigsBuilder("aubo_e5_10", package_name="aubo_e5_moveit_config").to_moveit_configs()
+    moveit_config = (
+        MoveItConfigsBuilder("aubo_e5_10", package_name="aubo_e5_moveit_config")
+        .robot_description_kinematics("config/kinematics.yaml")
+        .to_moveit_configs()
+    )
     return generate_demo_launch(moveit_config)
